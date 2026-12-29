@@ -1,0 +1,15 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "⠛",
+  "definitions": {
+    "⠛": {
+      "kind": "expr",
+      "source": "(λ (δ β) (? δ (ℳ (λ (χ) (+ 10240 χ)) β) (ℳ (λ (χ) (- χ 10240)) β)))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "Glyph-LLM3"
+  }
+}
